@@ -1,0 +1,14 @@
+C:\Users\setha\DCIT 318\bin\Debug\net9.0\DCIT 318.exe
+C:\Users\setha\DCIT 318\bin\Debug\net9.0\DCIT 318.deps.json
+C:\Users\setha\DCIT 318\bin\Debug\net9.0\DCIT 318.runtimeconfig.json
+C:\Users\setha\DCIT 318\bin\Debug\net9.0\DCIT 318.dll
+C:\Users\setha\DCIT 318\bin\Debug\net9.0\DCIT 318.pdb
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.AssemblyInfoInputs.cache
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.AssemblyInfo.cs
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.csproj.CoreCompileInputs.cache
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.dll
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\refint\DCIT 318.dll
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.pdb
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\DCIT 318.genruntimeconfig.cache
+C:\Users\setha\DCIT 318\obj\Debug\net9.0\ref\DCIT 318.dll

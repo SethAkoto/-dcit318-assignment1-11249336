@@ -1,6 +1,8 @@
-using System;
+namespace TicketSystem
+{
+    using System;
 
-class Program
+class TicketCalculator
 {
     static void Main()
     {
@@ -25,4 +27,5 @@ class Program
             Console.WriteLine("Invalid input! Please enter a number.");
         }
     }
+}
 }
